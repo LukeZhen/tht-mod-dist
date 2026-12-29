@@ -1,7 +1,7 @@
 product=TanHaiTacMod
-ver=0.5.1
+ver=0.5.2
 app=0.5.0
-lua_url=https://raw.githubusercontent.com/LukeZhen/tht-mod-dist/main/tht_v0.5.1.lua
-lua_sha256=dff16a908a1ee6525634b1e8bc07721b2667ec019a6eb92f84a18d33689933c0
+lua_url=https://raw.githubusercontent.com/LukeZhen/tht-mod-dist/main/tht_v0.5.2.lua
+lua_sha256=da2987d0552a0a5f85145a25a673c50c960bfb3674af5721174955e43aa25052
 notes=Thêm Auto Đậu Thần (Đậu Thần Đơn). Sửa lỗi không nhận được quà trong thư.
-sig=MEQCIFFIz7axAxQAmsqs6NsfCjw4z6Ko0oxTtJN525aYhXAwAiBiI7Tohadkzkj8qAd4Ap6ARziGvEDncFHMCieOipav0w==
+sig=MEUCIQDRzlB96Dsm8Zkkc20ayFke6uLNHoYfStmACtYbzD1BxAIgb+ZM2X0rLM6ZIyqk2uTs1+yoz1gaJ1A+n/0eg0A7miE=
