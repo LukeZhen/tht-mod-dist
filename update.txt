@@ -1,7 +1,7 @@
 product=TanHaiTacMod
-ver=0.4.1
-app=0.4.0
-lua_url=https://raw.githubusercontent.com/LukeZhen/tht-mod-dist/main/tht_v0.4.1.lua
-lua_sha256=f5793f19199f29405513565f0f4c20336785c89d7db2c46ea184ac4d722350ff
-notes=Số vàng dễ đọc hơn
-sig=MEUCIQCgLjv+OM2ZocdZZr0zHoMh6uPQNI5Oe6ZmECFhkWpOJAIgXpU63kgWCfVcAY5Fc3Q/vmnuKver3pZin0Yn4lvgMgc=
+ver=0.5.1
+app=0.5.0
+lua_url=https://raw.githubusercontent.com/LukeZhen/tht-mod-dist/main/tht_v0.5.1.lua
+lua_sha256=dff16a908a1ee6525634b1e8bc07721b2667ec019a6eb92f84a18d33689933c0
+notes=Thêm Auto Đậu Thần (Đậu Thần Đơn). Sửa lỗi không nhận được quà trong thư.
+sig=MEQCIFFIz7axAxQAmsqs6NsfCjw4z6Ko0oxTtJN525aYhXAwAiBiI7Tohadkzkj8qAd4Ap6ARziGvEDncFHMCieOipav0w==
